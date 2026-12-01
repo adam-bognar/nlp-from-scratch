@@ -4,7 +4,7 @@ import numpy as np
 
 # 1. DATA LOADING & PREPROCESSING
 
-DATA_PATH = Path(__file__).parent / "data" / "names.txt"
+DATA_PATH = Path(__file__).parent.parent / "data" / "names.txt"
 
 
 def load_names(path):
